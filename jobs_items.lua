@@ -4,257 +4,257 @@ function JobsItems()
 	InventoryClothing({id = "job_police_cap", name = "Police Cap", slot = "head", layer = 2, vox = "MOD/vox/job_police_cap.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.policecap", price = 150, icon = "icons/job_police_cap.png", drop = "vox/drop_job_police_cap.vox"})
+		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.policecap", materials = "wool:120 plastic:40 leather:15 copper:10 zinc:5", price = 150, icon = "icons/job_police_cap.png", drop = "vox/drop_job_police_cap.vox"})
 	InventoryClothing({id = "job_guard_cap", name = "Prison Guard Cap", slot = "head", layer = 2, vox = "MOD/vox/job_guard_cap.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.guardcap", price = 150, icon = "icons/job_guard_cap.png", drop = "vox/drop_job_guard_cap.vox"})
+		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.guardcap", materials = "wool:120 plastic:40 leather:15 copper:10 zinc:5", price = 150, icon = "icons/job_guard_cap.png", drop = "vox/drop_job_guard_cap.vox"})
 	InventoryClothing({id = "job_security_cap", name = "Security Cap", slot = "head", layer = 2, vox = "MOD/vox/job_security_cap.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.securitycap", price = 120, icon = "icons/job_security_cap.png", drop = "vox/drop_job_security_cap.vox"})
+		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.securitycap", materials = "cloth:90 plastic:20", price = 120, icon = "icons/job_security_cap.png", drop = "vox/drop_job_security_cap.vox"})
 	InventoryClothing({id = "job_pilot_cap", name = "Pilot Cap", slot = "head", layer = 2, vox = "MOD/vox/job_pilot_cap.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.pilotcap", price = 180, icon = "icons/job_pilot_cap.png", drop = "vox/drop_job_pilot_cap.vox"})
+		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.pilotcap", materials = "wool:120 plastic:40 leather:15 copper:12 zinc:6", price = 180, icon = "icons/job_pilot_cap.png", drop = "vox/drop_job_pilot_cap.vox"})
 	InventoryClothing({id = "job_mail_cap", name = "Mail Carrier Cap", slot = "head", layer = 2, vox = "MOD/vox/job_mail_cap.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.mailcap", price = 80, icon = "icons/job_mail_cap.png", drop = "vox/drop_job_mail_cap.vox"})
+		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.mailcap", materials = "cloth:90 plastic:20", price = 80, icon = "icons/job_mail_cap.png", drop = "vox/drop_job_mail_cap.vox"})
 	InventoryClothing({id = "job_fire_helmet", name = "Firefighter Helmet", slot = "head", layer = 2, vox = "MOD/vox/job_fire_helmet.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.14, mobility = -0.01, noise = 0.02, swim = -0.05, type = "armor.head.firehelmet", price = 500, icon = "icons/job_fire_helmet.png", drop = "vox/drop_job_fire_helmet.vox"})
+		tint = false, armor = 0.14, mobility = -0.01, noise = 0.02, swim = -0.05, type = "armor.head.firehelmet", materials = "plastic:1100 cloth:150 leather:100 steel:40 aluminium:20", price = 500, icon = "icons/job_fire_helmet.png", drop = "vox/drop_job_fire_helmet.vox"})
 	InventoryClothing({id = "job_hardhat", name = "Hard Hat with Ear Defenders", slot = "head", layer = 2, vox = "MOD/vox/job_hardhat.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.10, mobility = 0.00, noise = -0.02, swim = -0.02, type = "armor.head.hardhat", price = 250, icon = "icons/job_hardhat.png", drop = "vox/drop_job_hardhat.vox"})
+		tint = false, armor = 0.10, mobility = 0.00, noise = -0.02, swim = -0.02, type = "armor.head.hardhat", materials = "plastic:560 steel:20 cloth:20", price = 250, icon = "icons/job_hardhat.png", drop = "vox/drop_job_hardhat.vox"})
 	InventoryClothing({id = "job_miner_helmet", name = "Miner Helmet", slot = "head", layer = 2, vox = "MOD/vox/job_miner_helmet.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.10, mobility = 0.00, noise = 0.00, swim = -0.02, type = "armor.head.minerhelmet", price = 400, icon = "icons/job_miner_helmet.png", drop = "vox/drop_job_miner_helmet.vox"})
+		tint = false, armor = 0.10, mobility = 0.00, noise = 0.00, swim = -0.02, type = "armor.head.minerhelmet", materials = "plastic:500 glass:20 copper:20 aluminium:20 cloth:20 steel:10", price = 400, icon = "icons/job_miner_helmet.png", drop = "vox/drop_job_miner_helmet.vox"})
 	InventoryClothing({id = "job_judge_wig", name = "Judge Wig", slot = "head", layer = 2, vox = "MOD/vox/job_judge_wig.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.01, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.judgewig", price = 300, icon = "icons/job_judge_wig.png", drop = "vox/drop_job_judge_wig.vox"})
+		tint = false, armor = 0.01, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.judgewig", materials = "wool:180 cloth:40", price = 300, icon = "icons/job_judge_wig.png", drop = "vox/drop_job_judge_wig.vox"})
 	InventoryClothing({id = "job_prison_cap", name = "Prisoner Cap", slot = "head", layer = 2, vox = "MOD/vox/job_prison_cap.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.01, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.prisoncap", price = 30, icon = "icons/job_prison_cap.png", drop = "vox/drop_job_prison_cap.vox"})
+		tint = false, armor = 0.01, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.prisoncap", materials = "cloth:60", price = 30, icon = "icons/job_prison_cap.png", drop = "vox/drop_job_prison_cap.vox"})
 	InventoryClothing({id = "job_chef_hat", name = "Chef Hat", slot = "head", layer = 2, vox = "MOD/vox/job_chef_hat.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.01, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.chefhat", price = 60, icon = "icons/job_chef_hat.png", drop = "vox/drop_job_chef_hat.vox"})
+		tint = false, armor = 0.01, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.chefhat", materials = "cloth:60", price = 60, icon = "icons/job_chef_hat.png", drop = "vox/drop_job_chef_hat.vox"})
 	InventoryClothing({id = "job_surgical_cap", name = "Surgical Cap and Mask", slot = "head", layer = 2, vox = "MOD/vox/job_surgical_cap.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.01, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.surgicalcap", price = 60, icon = "icons/job_surgical_cap.png", drop = "vox/drop_job_surgical_cap.vox"})
+		tint = false, armor = 0.01, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.surgicalcap", materials = "cloth:15 plastic:4 aluminium:1", price = 60, icon = "icons/job_surgical_cap.png", drop = "vox/drop_job_surgical_cap.vox"})
 	InventoryClothing({id = "job_nurse_cap", name = "Nurse Cap", slot = "head", layer = 2, vox = "MOD/vox/job_nurse_cap.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.01, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.nursecap", price = 60, icon = "icons/job_nurse_cap.png", drop = "vox/drop_job_nurse_cap.vox"})
+		tint = false, armor = 0.01, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.nursecap", materials = "cloth:20", price = 60, icon = "icons/job_nurse_cap.png", drop = "vox/drop_job_nurse_cap.vox"})
 	InventoryClothing({id = "job_lab_goggles", name = "Safety Goggles", slot = "head", layer = 2, vox = "MOD/vox/job_lab_goggles.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.goggles", price = 80, icon = "icons/job_lab_goggles.png", drop = "vox/drop_job_lab_goggles.vox"})
+		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.head.goggles", materials = "plastic:90 rubber:10", price = 80, icon = "icons/job_lab_goggles.png", drop = "vox/drop_job_lab_goggles.vox"})
 	InventoryClothing({id = "job_straw_hat", name = "Straw Hat", slot = "head", layer = 2, vox = "MOD/vox/job_straw_hat.vox",
 		parts = "head",
 		covers = "",
-		tint = false, armor = 0.01, mobility = 0.00, noise = -0.01, swim = 0.00, type = "clothing.head.strawhat", price = 60, icon = "icons/job_straw_hat.png", drop = "vox/drop_job_straw_hat.vox"})
+		tint = false, armor = 0.01, mobility = 0.00, noise = -0.01, swim = 0.00, type = "clothing.head.strawhat", materials = "wood:140 cloth:10", price = 60, icon = "icons/job_straw_hat.png", drop = "vox/drop_job_straw_hat.vox"})
 	InventoryClothing({id = "job_doctor_coat", name = "Doctor's Coat", slot = "top", layer = 1, vox = "MOD/vox/job_doctor_coat.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.doctorcoat", price = 300, icon = "icons/job_doctor_coat.png", drop = "vox/drop_job_doctor_coat.vox"})
+		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.doctorcoat", materials = "cloth:650 plastic:10", price = 300, icon = "icons/job_doctor_coat.png", drop = "vox/drop_job_doctor_coat.vox"})
 	InventoryClothing({id = "job_lab_coat", name = "Lab Coat", slot = "top", layer = 1, vox = "MOD/vox/job_lab_coat.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.labcoat", price = 250, icon = "icons/job_lab_coat.png", drop = "vox/drop_job_lab_coat.vox"})
+		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.labcoat", materials = "cloth:600 plastic:10", price = 250, icon = "icons/job_lab_coat.png", drop = "vox/drop_job_lab_coat.vox"})
 	InventoryClothing({id = "job_scrubs_blue", name = "Scrubs (Blue)", slot = "top", layer = 1, vox = "MOD/vox/job_scrubs_blue.vox",
 		parts = "stomach chest shoulder_l arm_upper_l shoulder_r arm_upper_r",
 		covers = "stomach chest shoulder_l arm_upper_l shoulder_r arm_upper_r",
-		tint = true, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.scrubs", price = 100, icon = "icons/job_scrubs_blue.png", drop = "vox/drop_job_scrubs_blue.vox"})
+		tint = true, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.scrubs", materials = "cloth:200", price = 100, icon = "icons/job_scrubs_blue.png", drop = "vox/drop_job_scrubs_blue.vox"})
 	InventoryClothing({id = "job_scrubs_green", name = "Surgical Scrubs (Green)", slot = "top", layer = 1, vox = "MOD/vox/job_scrubs_green.vox",
 		parts = "stomach chest shoulder_l arm_upper_l shoulder_r arm_upper_r",
 		covers = "stomach chest shoulder_l arm_upper_l shoulder_r arm_upper_r",
-		tint = true, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.scrubs", price = 100, icon = "icons/job_scrubs_green.png", drop = "vox/drop_job_scrubs_green.vox"})
+		tint = true, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.scrubs", materials = "cloth:200", price = 100, icon = "icons/job_scrubs_green.png", drop = "vox/drop_job_scrubs_green.vox"})
 	InventoryClothing({id = "job_police_shirt", name = "Police Shirt", slot = "top", layer = 1, vox = "MOD/vox/job_police_shirt.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.05, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.policeshirt", price = 250, icon = "icons/job_police_shirt.png", drop = "vox/drop_job_police_shirt.vox"})
+		tint = false, armor = 0.05, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.policeshirt", materials = "cloth:250 copper:15 zinc:8 plastic:5 steel:5", price = 250, icon = "icons/job_police_shirt.png", drop = "vox/drop_job_police_shirt.vox"})
 	InventoryClothing({id = "job_guard_shirt", name = "Prison Guard Shirt", slot = "top", layer = 1, vox = "MOD/vox/job_guard_shirt.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.05, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.guardshirt", price = 250, icon = "icons/job_guard_shirt.png", drop = "vox/drop_job_guard_shirt.vox"})
+		tint = false, armor = 0.05, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.guardshirt", materials = "cloth:250 copper:15 zinc:8 plastic:5 steel:5", price = 250, icon = "icons/job_guard_shirt.png", drop = "vox/drop_job_guard_shirt.vox"})
 	InventoryClothing({id = "job_security_shirt", name = "Security Shirt", slot = "top", layer = 1, vox = "MOD/vox/job_security_shirt.vox",
 		parts = "stomach chest shoulder_l arm_upper_l shoulder_r arm_upper_r",
 		covers = "stomach chest shoulder_l arm_upper_l shoulder_r arm_upper_r",
-		tint = true, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.securityshirt", price = 150, icon = "icons/job_security_shirt.png", drop = "vox/drop_job_security_shirt.vox"})
+		tint = true, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.securityshirt", materials = "cloth:250 plastic:10", price = 150, icon = "icons/job_security_shirt.png", drop = "vox/drop_job_security_shirt.vox"})
 	InventoryClothing({id = "job_fire_coat", name = "Firefighter Coat", slot = "top", layer = 1, vox = "MOD/vox/job_fire_coat.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.12, mobility = -0.02, noise = 0.04, swim = -0.10, type = "armor.upper.firecoat", price = 900, icon = "icons/job_fire_coat.png", drop = "vox/drop_job_fire_coat.vox"})
+		tint = false, armor = 0.12, mobility = -0.02, noise = 0.04, swim = -0.10, type = "armor.upper.firecoat", materials = "cloth:2000 plastic:300 steel:60 aluminium:20", price = 900, icon = "icons/job_fire_coat.png", drop = "vox/drop_job_fire_coat.vox"})
 	InventoryClothing({id = "job_judge_robe", name = "Judge's Robe", slot = "top", layer = 1, vox = "MOD/vox/job_judge_robe.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.03, mobility = 0.00, noise = 0.02, swim = -0.05, type = "clothing.upper.judgerobe", price = 500, icon = "icons/job_judge_robe.png", drop = "vox/drop_job_judge_robe.vox"})
+		tint = false, armor = 0.03, mobility = 0.00, noise = 0.02, swim = -0.05, type = "clothing.upper.judgerobe", materials = "wool:900 cloth:300", price = 500, icon = "icons/job_judge_robe.png", drop = "vox/drop_job_judge_robe.vox"})
 	InventoryClothing({id = "job_suit_jacket", name = "Suit Jacket", slot = "top", layer = 1, vox = "MOD/vox/job_suit_jacket.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.suitjacket", price = 600, icon = "icons/job_suit_jacket.png", drop = "vox/drop_job_suit_jacket.vox"})
+		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.suitjacket", materials = "wool:700 cloth:150 plastic:15", price = 600, icon = "icons/job_suit_jacket.png", drop = "vox/drop_job_suit_jacket.vox"})
 	InventoryClothing({id = "job_blazer", name = "Women's Blazer", slot = "top", layer = 1, vox = "MOD/vox/job_blazer.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = true, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.blazer", price = 550, icon = "icons/job_blazer.png", drop = "vox/drop_job_blazer.vox"})
+		tint = true, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.blazer", materials = "wool:550 cloth:120 plastic:12", price = 550, icon = "icons/job_blazer.png", drop = "vox/drop_job_blazer.vox"})
 	InventoryClothing({id = "job_prison_top", name = "Prisoner Shirt (Stripes)", slot = "top", layer = 1, vox = "MOD/vox/job_prison_top.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.prisonshirt", price = 20, icon = "icons/job_prison_top.png", drop = "vox/drop_job_prison_top.vox"})
+		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.prisonshirt", materials = "cloth:250", price = 20, icon = "icons/job_prison_top.png", drop = "vox/drop_job_prison_top.vox"})
 	InventoryClothing({id = "job_orange_top", name = "Prisoner Jumpsuit Top (Orange)", slot = "top", layer = 1, vox = "MOD/vox/job_orange_top.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.prisonshirt", price = 20, icon = "icons/job_orange_top.png", drop = "vox/drop_job_orange_top.vox"})
+		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.prisonshirt", materials = "cloth:300 plastic:5", price = 20, icon = "icons/job_orange_top.png", drop = "vox/drop_job_orange_top.vox"})
 	InventoryClothing({id = "job_chef_jacket", name = "Chef's Jacket", slot = "top", layer = 1, vox = "MOD/vox/job_chef_jacket.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.chefjacket", price = 180, icon = "icons/job_chef_jacket.png", drop = "vox/drop_job_chef_jacket.vox"})
+		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.chefjacket", materials = "cloth:500 plastic:15", price = 180, icon = "icons/job_chef_jacket.png", drop = "vox/drop_job_chef_jacket.vox"})
 	InventoryClothing({id = "job_hivis_jacket", name = "Hi-Vis Work Jacket", slot = "top", layer = 1, vox = "MOD/vox/job_hivis_jacket.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.04, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.hivisjacket", price = 200, icon = "icons/job_hivis_jacket.png", drop = "vox/drop_job_hivis_jacket.vox"})
+		tint = false, armor = 0.04, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.hivisjacket", materials = "cloth:900 plastic:150 steel:20", price = 200, icon = "icons/job_hivis_jacket.png", drop = "vox/drop_job_hivis_jacket.vox"})
 	InventoryClothing({id = "job_mechanic_top", name = "Mechanic Coveralls Top", slot = "top", layer = 1, vox = "MOD/vox/job_mechanic_top.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.04, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.coveralls", price = 150, icon = "icons/job_mechanic_top.png", drop = "vox/drop_job_mechanic_top.vox"})
+		tint = false, armor = 0.04, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.coveralls", materials = "cloth:550 steel:15", price = 150, icon = "icons/job_mechanic_top.png", drop = "vox/drop_job_mechanic_top.vox"})
 	InventoryClothing({id = "job_pilot_shirt", name = "Pilot Shirt", slot = "top", layer = 1, vox = "MOD/vox/job_pilot_shirt.vox",
 		parts = "stomach chest shoulder_l arm_upper_l shoulder_r arm_upper_r",
 		covers = "stomach chest shoulder_l arm_upper_l shoulder_r arm_upper_r",
-		tint = true, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.pilotshirt", price = 250, icon = "icons/job_pilot_shirt.png", drop = "vox/drop_job_pilot_shirt.vox"})
+		tint = true, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.pilotshirt", materials = "cloth:250 copper:10 zinc:5 plastic:5", price = 250, icon = "icons/job_pilot_shirt.png", drop = "vox/drop_job_pilot_shirt.vox"})
 	InventoryClothing({id = "job_farmer_shirt", name = "Plaid Shirt and Bib", slot = "top", layer = 1, vox = "MOD/vox/job_farmer_shirt.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.farmershirt", price = 120, icon = "icons/job_farmer_shirt.png", drop = "vox/drop_job_farmer_shirt.vox"})
+		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.farmershirt", materials = "cloth:500 steel:20", price = 120, icon = "icons/job_farmer_shirt.png", drop = "vox/drop_job_farmer_shirt.vox"})
 	InventoryClothing({id = "job_miner_jacket", name = "Miner Jacket", slot = "top", layer = 1, vox = "MOD/vox/job_miner_jacket.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.05, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.minerjacket", price = 220, icon = "icons/job_miner_jacket.png", drop = "vox/drop_job_miner_jacket.vox"})
+		tint = false, armor = 0.05, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.minerjacket", materials = "cloth:900 plastic:120 steel:20", price = 220, icon = "icons/job_miner_jacket.png", drop = "vox/drop_job_miner_jacket.vox"})
 	InventoryClothing({id = "job_waiter_vest", name = "Waistcoat and Bow Tie", slot = "top", layer = 1, vox = "MOD/vox/job_waiter_vest.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.waistcoat", price = 200, icon = "icons/job_waiter_vest.png", drop = "vox/drop_job_waiter_vest.vox"})
+		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.waistcoat", materials = "wool:200 cloth:100 plastic:10", price = 200, icon = "icons/job_waiter_vest.png", drop = "vox/drop_job_waiter_vest.vox"})
 	InventoryClothing({id = "job_butler_coat", name = "Butler's Tailcoat", slot = "top", layer = 1, vox = "MOD/vox/job_butler_coat.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.tailcoat", price = 500, icon = "icons/job_butler_coat.png", drop = "vox/drop_job_butler_coat.vox"})
+		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.tailcoat", materials = "wool:900 cloth:200 plastic:15", price = 500, icon = "icons/job_butler_coat.png", drop = "vox/drop_job_butler_coat.vox"})
 	InventoryClothing({id = "job_referee_shirt", name = "Referee Shirt", slot = "top", layer = 1, vox = "MOD/vox/job_referee_shirt.vox",
 		parts = "stomach chest shoulder_l arm_upper_l shoulder_r arm_upper_r",
 		covers = "stomach chest shoulder_l arm_upper_l shoulder_r arm_upper_r",
-		tint = true, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.refereeshirt", price = 100, icon = "icons/job_referee_shirt.png", drop = "vox/drop_job_referee_shirt.vox"})
+		tint = true, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.refereeshirt", materials = "cloth:200 plastic:15", price = 100, icon = "icons/job_referee_shirt.png", drop = "vox/drop_job_referee_shirt.vox"})
 	InventoryClothing({id = "job_mail_shirt", name = "Mail Carrier Shirt", slot = "top", layer = 1, vox = "MOD/vox/job_mail_shirt.vox",
 		parts = "stomach chest shoulder_l arm_upper_l shoulder_r arm_upper_r",
 		covers = "stomach chest shoulder_l arm_upper_l shoulder_r arm_upper_r",
-		tint = true, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.mailshirt", price = 100, icon = "icons/job_mail_shirt.png", drop = "vox/drop_job_mail_shirt.vox"})
+		tint = true, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.mailshirt", materials = "cloth:220", price = 100, icon = "icons/job_mail_shirt.png", drop = "vox/drop_job_mail_shirt.vox"})
 	InventoryClothing({id = "job_priest_shirt", name = "Clerical Shirt", slot = "top", layer = 1, vox = "MOD/vox/job_priest_shirt.vox",
 		parts = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
 		covers = "stomach chest shoulder_l arm_upper_l arm_lower_l shoulder_r arm_upper_r arm_lower_r",
-		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.clericalshirt", price = 150, icon = "icons/job_priest_shirt.png", drop = "vox/drop_job_priest_shirt.vox"})
+		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.upper.clericalshirt", materials = "cloth:250 plastic:10", price = 150, icon = "icons/job_priest_shirt.png", drop = "vox/drop_job_priest_shirt.vox"})
 	InventoryClothing({id = "job_trousers_black", name = "Black Trousers", slot = "legs", layer = 1, vox = "MOD/vox/job_trousers_black.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.trousers", price = 120, icon = "icons/job_trousers_black.png", drop = "vox/drop_job_trousers_black.vox"})
+		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.trousers", materials = "cloth:450 plastic:5 steel:5", price = 120, icon = "icons/job_trousers_black.png", drop = "vox/drop_job_trousers_black.vox"})
 	InventoryClothing({id = "job_slacks_grey", name = "Grey Slacks", slot = "legs", layer = 1, vox = "MOD/vox/job_slacks_grey.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.trousers", price = 120, icon = "icons/job_slacks_grey.png", drop = "vox/drop_job_slacks_grey.vox"})
+		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.trousers", materials = "wool:450 cloth:30 steel:5", price = 120, icon = "icons/job_slacks_grey.png", drop = "vox/drop_job_slacks_grey.vox"})
 	InventoryClothing({id = "job_suit_trousers", name = "Suit Trousers", slot = "legs", layer = 1, vox = "MOD/vox/job_suit_trousers.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.trousers", price = 250, icon = "icons/job_suit_trousers.png", drop = "vox/drop_job_suit_trousers.vox"})
+		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.trousers", materials = "wool:450 cloth:40 steel:5", price = 250, icon = "icons/job_suit_trousers.png", drop = "vox/drop_job_suit_trousers.vox"})
 	InventoryClothing({id = "job_pencil_skirt", name = "Pencil Skirt", slot = "legs", layer = 1, vox = "MOD/vox/job_pencil_skirt.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = true, armor = 0.01, mobility = -0.02, noise = 0.00, swim = 0.00, type = "clothing.lower.skirt", price = 200, icon = "icons/job_pencil_skirt.png", drop = "vox/drop_job_pencil_skirt.vox"})
+		tint = true, armor = 0.01, mobility = -0.02, noise = 0.00, swim = 0.00, type = "clothing.lower.skirt", materials = "wool:250 cloth:30 steel:3", price = 200, icon = "icons/job_pencil_skirt.png", drop = "vox/drop_job_pencil_skirt.vox"})
 	InventoryClothing({id = "job_police_trousers", name = "Police Trousers and Duty Belt", slot = "legs", layer = 1, vox = "MOD/vox/job_police_trousers.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.05, mobility = 0.00, noise = 0.02, swim = 0.00, type = "clothing.lower.policetrousers", price = 300, icon = "icons/job_police_trousers.png", drop = "vox/drop_job_police_trousers.vox"})
+		tint = false, armor = 0.05, mobility = 0.00, noise = 0.02, swim = 0.00, type = "clothing.lower.policetrousers", materials = "cloth:500 leather:500 steel:330 plastic:120", price = 300, icon = "icons/job_police_trousers.png", drop = "vox/drop_job_police_trousers.vox"})
 	InventoryClothing({id = "job_guard_trousers", name = "Prison Guard Trousers and Baton", slot = "legs", layer = 1, vox = "MOD/vox/job_guard_trousers.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.05, mobility = 0.00, noise = 0.02, swim = 0.00, type = "clothing.lower.guardtrousers", price = 280, icon = "icons/job_guard_trousers.png", drop = "vox/drop_job_guard_trousers.vox"})
+		tint = false, armor = 0.05, mobility = 0.00, noise = 0.02, swim = 0.00, type = "clothing.lower.guardtrousers", materials = "plastic:550 cloth:450 leather:300 steel:30", price = 280, icon = "icons/job_guard_trousers.png", drop = "vox/drop_job_guard_trousers.vox"})
 	InventoryClothing({id = "job_fire_trousers", name = "Firefighter Trousers", slot = "legs", layer = 1, vox = "MOD/vox/job_fire_trousers.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.10, mobility = -0.02, noise = 0.03, swim = -0.10, type = "armor.lower.firetrousers", price = 600, icon = "icons/job_fire_trousers.png", drop = "vox/drop_job_fire_trousers.vox"})
+		tint = false, armor = 0.10, mobility = -0.02, noise = 0.03, swim = -0.10, type = "armor.lower.firetrousers", materials = "cloth:1500 plastic:200 steel:40", price = 600, icon = "icons/job_fire_trousers.png", drop = "vox/drop_job_fire_trousers.vox"})
 	InventoryClothing({id = "job_scrubs_blue_pants", name = "Scrub Trousers (Blue)", slot = "legs", layer = 1, vox = "MOD/vox/job_scrubs_blue_pants.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.scrubs", price = 80, icon = "icons/job_scrubs_blue_pants.png", drop = "vox/drop_job_scrubs_blue_pants.vox"})
+		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.scrubs", materials = "cloth:180", price = 80, icon = "icons/job_scrubs_blue_pants.png", drop = "vox/drop_job_scrubs_blue_pants.vox"})
 	InventoryClothing({id = "job_scrubs_green_pants", name = "Surgical Scrub Trousers (Green)", slot = "legs", layer = 1, vox = "MOD/vox/job_scrubs_green_pants.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.scrubs", price = 80, icon = "icons/job_scrubs_green_pants.png", drop = "vox/drop_job_scrubs_green_pants.vox"})
+		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.scrubs", materials = "cloth:180", price = 80, icon = "icons/job_scrubs_green_pants.png", drop = "vox/drop_job_scrubs_green_pants.vox"})
 	InventoryClothing({id = "job_prison_pants", name = "Prisoner Trousers (Stripes)", slot = "legs", layer = 1, vox = "MOD/vox/job_prison_pants.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.prisontrousers", price = 20, icon = "icons/job_prison_pants.png", drop = "vox/drop_job_prison_pants.vox"})
+		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.prisontrousers", materials = "cloth:300", price = 20, icon = "icons/job_prison_pants.png", drop = "vox/drop_job_prison_pants.vox"})
 	InventoryClothing({id = "job_orange_pants", name = "Prisoner Jumpsuit Trousers (Orange)", slot = "legs", layer = 1, vox = "MOD/vox/job_orange_pants.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.prisontrousers", price = 20, icon = "icons/job_orange_pants.png", drop = "vox/drop_job_orange_pants.vox"})
+		tint = false, armor = 0.02, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.prisontrousers", materials = "cloth:330", price = 20, icon = "icons/job_orange_pants.png", drop = "vox/drop_job_orange_pants.vox"})
 	InventoryClothing({id = "job_chef_pants", name = "Chef Trousers", slot = "legs", layer = 1, vox = "MOD/vox/job_chef_pants.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.cheftrousers", price = 100, icon = "icons/job_chef_pants.png", drop = "vox/drop_job_chef_pants.vox"})
+		tint = false, armor = 0.03, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.cheftrousers", materials = "cloth:400 plastic:5", price = 100, icon = "icons/job_chef_pants.png", drop = "vox/drop_job_chef_pants.vox"})
 	InventoryClothing({id = "job_work_trousers", name = "Work Trousers", slot = "legs", layer = 1, vox = "MOD/vox/job_work_trousers.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.05, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.worktrousers", price = 180, icon = "icons/job_work_trousers.png", drop = "vox/drop_job_work_trousers.vox"})
+		tint = false, armor = 0.05, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.worktrousers", materials = "cloth:700 plastic:30 steel:20", price = 180, icon = "icons/job_work_trousers.png", drop = "vox/drop_job_work_trousers.vox"})
 	InventoryClothing({id = "job_mechanic_pants", name = "Mechanic Coveralls Trousers", slot = "legs", layer = 1, vox = "MOD/vox/job_mechanic_pants.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.04, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.coveralls", price = 120, icon = "icons/job_mechanic_pants.png", drop = "vox/drop_job_mechanic_pants.vox"})
+		tint = false, armor = 0.04, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.coveralls", materials = "cloth:550 steel:10", price = 120, icon = "icons/job_mechanic_pants.png", drop = "vox/drop_job_mechanic_pants.vox"})
 	InventoryClothing({id = "job_dungarees", name = "Denim Dungarees", slot = "legs", layer = 1, vox = "MOD/vox/job_dungarees.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.04, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.dungarees", price = 140, icon = "icons/job_dungarees.png", drop = "vox/drop_job_dungarees.vox"})
+		tint = false, armor = 0.04, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.dungarees", materials = "cloth:900 steel:30 copper:20 zinc:10", price = 140, icon = "icons/job_dungarees.png", drop = "vox/drop_job_dungarees.vox"})
 	InventoryClothing({id = "job_miner_pants", name = "Miner Trousers", slot = "legs", layer = 1, vox = "MOD/vox/job_miner_pants.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = false, armor = 0.05, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.minertrousers", price = 180, icon = "icons/job_miner_pants.png", drop = "vox/drop_job_miner_pants.vox"})
+		tint = false, armor = 0.05, mobility = 0.00, noise = 0.00, swim = 0.00, type = "clothing.lower.minertrousers", materials = "cloth:750 plastic:80 steel:10", price = 180, icon = "icons/job_miner_pants.png", drop = "vox/drop_job_miner_pants.vox"})
 	InventoryClothing({id = "job_mail_shorts", name = "Mail Carrier Shorts", slot = "legs", layer = 1, vox = "MOD/vox/job_mail_shorts.vox",
 		parts = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
 		covers = "pelvis leg_upper_l leg_lower_l leg_upper_r leg_lower_r",
-		tint = true, armor = 0.01, mobility = 0.01, noise = 0.00, swim = 0.00, type = "clothing.lower.shorts", price = 80, icon = "icons/job_mail_shorts.png", drop = "vox/drop_job_mail_shorts.vox"})
+		tint = true, armor = 0.01, mobility = 0.01, noise = 0.00, swim = 0.00, type = "clothing.lower.shorts", materials = "cloth:250", price = 80, icon = "icons/job_mail_shorts.png", drop = "vox/drop_job_mail_shorts.vox"})
 	InventoryClothing({id = "job_dress_shoes", name = "Dress Shoes", slot = "feet", layer = 1, vox = "MOD/vox/job_dress_shoes.vox",
 		parts = "foot_l toes_l foot_r toes_r",
 		covers = "foot_l toes_l foot_r toes_r",
-		tint = false, armor = 0.01, mobility = 0.00, noise = 0.03, swim = 0.00, type = "clothing.feet.dressshoes", price = 200, icon = "icons/job_dress_shoes.png", drop = "vox/drop_job_dress_shoes.vox"})
+		tint = false, armor = 0.01, mobility = 0.00, noise = 0.03, swim = 0.00, type = "clothing.feet.dressshoes", materials = "leather:750 rubber:200", price = 200, icon = "icons/job_dress_shoes.png", drop = "vox/drop_job_dress_shoes.vox"})
 	InventoryClothing({id = "job_pumps", name = "Pumps", slot = "feet", layer = 1, vox = "MOD/vox/job_pumps.vox",
 		parts = "foot_l toes_l foot_r toes_r",
 		covers = "foot_l toes_l foot_r toes_r",
-		tint = true, armor = 0.01, mobility = -0.02, noise = 0.05, swim = 0.00, type = "clothing.feet.pumps", price = 200, icon = "icons/job_pumps.png", drop = "vox/drop_job_pumps.vox"})
+		tint = true, armor = 0.01, mobility = -0.02, noise = 0.05, swim = 0.00, type = "clothing.feet.pumps", materials = "leather:400 plastic:150 steel:10", price = 200, icon = "icons/job_pumps.png", drop = "vox/drop_job_pumps.vox"})
 	InventoryClothing({id = "job_work_boots", name = "Work Boots", slot = "feet", layer = 1, vox = "MOD/vox/job_work_boots.vox",
 		parts = "foot_l toes_l foot_r toes_r",
 		covers = "foot_l toes_l foot_r toes_r",
-		tint = false, armor = 0.04, mobility = 0.00, noise = 0.04, swim = -0.05, type = "clothing.feet.workboots", price = 220, icon = "icons/job_work_boots.png", drop = "vox/drop_job_work_boots.vox"})
+		tint = false, armor = 0.04, mobility = 0.00, noise = 0.04, swim = -0.05, type = "clothing.feet.workboots", materials = "leather:1200 rubber:500 steel:200 cloth:50", price = 220, icon = "icons/job_work_boots.png", drop = "vox/drop_job_work_boots.vox"})
 	InventoryClothing({id = "job_fire_boots", name = "Firefighter Boots", slot = "feet", layer = 1, vox = "MOD/vox/job_fire_boots.vox",
 		parts = "foot_l toes_l foot_r toes_r",
 		covers = "foot_l toes_l foot_r toes_r",
-		tint = false, armor = 0.05, mobility = -0.01, noise = 0.05, swim = -0.05, type = "clothing.feet.fireboots", price = 300, icon = "icons/job_fire_boots.png", drop = "vox/drop_job_fire_boots.vox"})
+		tint = false, armor = 0.05, mobility = -0.01, noise = 0.05, swim = -0.05, type = "clothing.feet.fireboots", materials = "rubber:2200 steel:300 cloth:150", price = 300, icon = "icons/job_fire_boots.png", drop = "vox/drop_job_fire_boots.vox"})
 	InventoryClothing({id = "job_white_clogs", name = "White Clogs", slot = "feet", layer = 1, vox = "MOD/vox/job_white_clogs.vox",
 		parts = "foot_l toes_l foot_r toes_r",
 		covers = "foot_l toes_l foot_r toes_r",
-		tint = false, armor = 0.01, mobility = 0.00, noise = 0.04, swim = 0.00, type = "clothing.feet.clogs", price = 80, icon = "icons/job_white_clogs.png", drop = "vox/drop_job_white_clogs.vox"})
+		tint = false, armor = 0.01, mobility = 0.00, noise = 0.04, swim = 0.00, type = "clothing.feet.clogs", materials = "plastic:550", price = 80, icon = "icons/job_white_clogs.png", drop = "vox/drop_job_white_clogs.vox"})
 	InventoryClothing({id = "job_slip_ons", name = "Canvas Slip-Ons", slot = "feet", layer = 1, vox = "MOD/vox/job_slip_ons.vox",
 		parts = "foot_l toes_l foot_r toes_r",
 		covers = "foot_l toes_l foot_r toes_r",
-		tint = false, armor = 0.00, mobility = 0.00, noise = -0.03, swim = 0.00, type = "clothing.feet.slipons", price = 20, icon = "icons/job_slip_ons.png", drop = "vox/drop_job_slip_ons.vox"})
+		tint = false, armor = 0.00, mobility = 0.00, noise = -0.03, swim = 0.00, type = "clothing.feet.slipons", materials = "rubber:350 cloth:200", price = 20, icon = "icons/job_slip_ons.png", drop = "vox/drop_job_slip_ons.vox"})
 	InventoryClothing({id = "job_air_tank", name = "Firefighter Air Tank", slot = "back", layer = 3, rigid = true, vox = "MOD/vox/job_air_tank.vox",
 		parts = "chest",
 		covers = "",
-		tint = false, armor = 0.00, mobility = -0.02, noise = 0.02, swim = -0.05, type = "equipment.back.airtank", price = 600, icon = "icons/job_air_tank.png", drop = "vox/drop_job_air_tank.vox"})
+		tint = false, armor = 0.00, mobility = -0.02, noise = 0.02, swim = -0.05, type = "equipment.back.airtank", materials = "plastic:3500 aluminium:2200 steel:600 cloth:500 copper:200 rubber:200 zinc:100", price = 600, icon = "icons/job_air_tank.png", drop = "vox/drop_job_air_tank.vox"})
 	InventoryClothing({id = "job_mail_bag", name = "Mail Bag", slot = "back", layer = 3, rigid = true, vox = "MOD/vox/job_mail_bag.vox",
 		parts = "chest",
 		covers = "",
-		tint = false, armor = 0.00, mobility = 0.00, noise = 0.01, swim = 0.00, type = "equipment.back.mailbag", price = 60, icon = "icons/job_mail_bag.png", drop = "vox/drop_job_mail_bag.vox"})
+		tint = false, armor = 0.00, mobility = 0.00, noise = 0.01, swim = 0.00, type = "equipment.back.mailbag", materials = "leather:900 paper:200 cloth:100 copper:15 zinc:8", price = 60, icon = "icons/job_mail_bag.png", drop = "vox/drop_job_mail_bag.vox"})
 end
