@@ -10,28 +10,29 @@ On the Steam Workshop: [McPuppet Common Jobs Clothing Pack Vol 1](https://steamc
 [**McPuppet Inventory System**](https://steamcommunity.com/sharedfiles/filedetails/?id=3840357667) (listed under Required items; Steam asks you to subscribe to it too). Enable both, then play any map. Buy the clothes in the inventory's store and drag them onto your character.
 
 ## The jobs
-- **Doctor**: white coat with a stethoscope and pockets, shirt and tie, grey slacks, dress shoes.
-- **Nurse**: nurse cap with a red cross, blue scrubs, white clogs.
-- **Surgeon**: surgical cap and mask, green scrubs.
-- **Police officer**: peaked cap with a checked band, shirt with badge, radio and a POLICE band across the back, trousers with a duty belt and holster.
-- **Firefighter**: helmet with a front shield, coat and trousers with reflective bands, rubber boots, an air tank on your back.
-- **Judge**: white wig, black robe with white tabs.
-- **Businessman**: charcoal suit, white shirt, red tie, pocket square.
-- **Businesswoman**: navy blazer over a cream blouse, pencil skirt, pumps.
-- **Prisoner**: black-and-white stripes with a cap, or the orange jumpsuit; canvas slip-ons.
-- **Prison guard**: grey uniform with a gold badge, a baton on the belt.
-- **Security guard**: black cap and polo, a yellow band across the back.
-- **Chef**: puffed chef's toque, double-breasted jacket, dark check trousers.
-- **Waiter**: waistcoat, bow tie and a watch chain. **Butler**: tailcoat with tails over a grey waistcoat, black bow tie.
-- **Construction worker**: hard hat with ear defenders, orange hi-vis jacket, work trousers with knee pads, work boots.
-- **Mechanic**: blue coveralls with grease stains and a red rag in the back pocket.
-- **Miner**: helmet with a head lamp that really lights the way (where you look, or where anyone wearing it faces), dark jacket and trousers with reflective bands.
-- **Farmer**: straw hat, plaid shirt, denim dungarees.
-- **Pilot**: captain's cap, white shirt with gold epaulettes and wings.
-- **Scientist**: lab coat with pens and an ID badge, safety goggles.
-- **Referee**: the black-and-white striped shirt.
-- **Mail carrier**: cap, light blue shirt, shorts with white socks, a mail bag.
-- **Priest**: black clerical shirt with the white collar and tab.
+- Doctor
+- Nurse
+- Surgeon
+- Police officer
+- Firefighter
+- Judge
+- Businessman
+- Businesswoman
+- Prisoner (stripes or orange jumpsuit)
+- Prison guard
+- Security guard
+- Chef
+- Waiter
+- Butler
+- Construction worker
+- Mechanic
+- Miner (with a working head lamp)
+- Farmer
+- Pilot
+- Scientist
+- Referee
+- Mail carrier
+- Priest
 
 Clothes fit every character of the game: tall, short, broad or slim, hair and all. Mix and match: every piece fits in its own slot (head, upper body, back, lower body, feet), and shared pieces like the black trousers, dress shoes and work boots go with many jobs. Helmets and heavy coats give a little armour.
 
