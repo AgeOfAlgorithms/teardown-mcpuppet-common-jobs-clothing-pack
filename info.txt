@@ -1,0 +1,6 @@
+name = McPuppet Common Jobs Clothing Pack Vol 1
+author = AgeOfAlgorithms and Claude
+description = Work clothes for 22 jobs for the McPuppet Inventory System (required: enable it too, then play any map, single player or multiplayer): doctor, nurse, surgeon, police officer, firefighter, judge, businessman, businesswoman, prisoner (stripes or orange), prison guard, security guard, chef, waiter, butler, construction worker, mechanic, miner (with a working head lamp), farmer, pilot, scientist, referee, mail carrier and priest. 64 pieces in all: hats and helmets, shirts, coats and jackets, trousers, a skirt, shoes and boots, an air tank and a mail bag. Buy them in the inventory's store. Other mods' NPCs can wear them too.
+tags = Gameplay
+version = 2
+preview = preview_td.jpg
